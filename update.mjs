@@ -57,36 +57,12 @@ if (!OUT) for (const f of fs.readdirSync('days')) if (f.slice(0, 10) < dayOf(40)
 const past = Object.fromEntries(WINDOWS.map(n => [n, [read(`days/${dayOf(n)}.json`), n >= 7 ? read(`days/${dayOf(n + 1)}.json`) : null].filter(Boolean)]));
 const grew = (repo, n) => { const k = repo.toLowerCase(), was = past[n].find(d => k in d); return was && k in snap ? snap[k] - was[k] : null; };
 
-// 记录还没攒够时，问 GitHub 要“最近点星的时间”直接数（不扣掉取消的星）。拿不到就空着
-let budget = 700;
-function counted(repo) {
-  const [owner, name] = repo.split('/'), out = {}, cut = WINDOWS.map(n => +now - n * 864e5);
-  const q = 'query($o:String!,$n:String!,$c:String){repository(owner:$o,name:$n){stargazers(first:100,after:$c,orderBy:{field:STARRED_AT,direction:DESC}){edges{starredAt}pageInfo{hasNextPage endCursor}}}}';
-  let cur = '', n = 0, i = 0, prev = Infinity;
-  try {
-    for (let p = 0; p < 150 && budget-- > 0; p++) {
-      const s = gh('graphql', '-f', 'query=' + q, '-f', 'o=' + owner, '-f', 'n=' + name, ...(cur ? ['-f', 'c=' + cur] : [])).data.repository.stargazers;
-      for (const e of s.edges) {
-        const t = Date.parse(e.starredAt);
-        if (!(t <= prev)) throw Error('顺序不对'); prev = t;
-        while (i < cut.length && t < cut[i]) out[WINDOWS[i++]] = n;
-        n++;
-      }
-      if (i >= cut.length) break;
-      if (!s.pageInfo.hasNextPage) break;
-      cur = s.pageInfo.endCursor;
-    }
-  } catch (e) { console.log(`${repo} 数不了最近点星：` + String(e.stderr || e.message).slice(0, 160)); }
-  return out;
-}
-
 if (!OUT) {
 const cn = d => `${+d.slice(5, 7)} 月 ${+d.slice(8, 10)} 日`;
 const apps = catalog.map(a => {
   const {repo, ...rest} = a, r = found.get(repo.toLowerCase()), was = old.apps.find(x => x.id === a.id);
   if (!r) { console.log('这次没抓到，沿用上次的：' + repo); return was ? {...rest, star: was.star, on: was.on, upd: was.upd, inc: {}} : null; }
   const inc = {}; for (const n of WINDOWS) { const v = grew(repo, n); if (v !== null) inc[n] = v; }
-  if (WINDOWS.some(n => !(n in inc))) { const c = counted(repo); for (const n of WINDOWS) if (!(n in inc) && n in c) inc[n] = c[n]; }
   return {...rest, star: r.stargazers_count, on: cn(today), upd: r.pushed_at.slice(0, 10), inc};
 }).filter(Boolean);
 write('apps.json', {v: 1, at: now.toISOString(), day: cn(today), apps});
