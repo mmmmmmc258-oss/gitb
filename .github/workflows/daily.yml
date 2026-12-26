@@ -1,0 +1,28 @@
+name: 每天更新
+on:
+  schedule:
+    - cron: '23 10 * * *'   # 太平洋时间冬天 2:23、夏天 3:23
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [catalog.json, seen.json, update.mjs]
+permissions:
+  contents: write
+concurrency:
+  group: daily
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node update.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "每天更新 $(date -u +%F)"
+          git pull --rebase
+          git push
