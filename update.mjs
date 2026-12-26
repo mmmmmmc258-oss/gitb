@@ -1,6 +1,7 @@
-// 每天跑一次：记下星数 → 算 1/3/7/30 天涨了多少 → 写 apps.json（App 读这个）
+// 每天跑一次：在全 GitHub 的热门项目里，按真实涨星排出 1/3/7/30 天榜和总榜（board.json），
+// 再给已经写好介绍的项目配上星数和涨星，写成 apps.json（App 读这个）
 // 只用 gh 命令，GitHub Actions 自带。用法：node update.mjs
-// 找新项目：node update.mjs --candidates <文件>，只把候选写到那个文件，不改仓库里的东西。候选没筛过，不要提交上来
+// 同一天里再跑（比如刚加了介绍），涨星直接用 board.json 里当天查过的，不重新扫，几分钟就好；要重扫加 --full
 import {execFileSync} from 'node:child_process';
 import fs from 'node:fs';
 
@@ -10,83 +11,95 @@ const nap = ms => new Promise(r => setTimeout(r, ms));
 const gh = (...a) => JSON.parse(execFileSync('gh', ['api', ...a], {encoding: 'utf8', maxBuffer: 1 << 27, stdio: ['ignore', 'pipe', 'pipe']}));
 const now = process.env.NOW ? new Date(process.env.NOW) : new Date();
 const dayOf = n => new Date(now - n * 864e5).toISOString().slice(0, 10);
-const OUT = process.argv[2] === '--candidates' ? process.argv[3] : '';
-if (process.argv[2] && !OUT) throw Error('用法：node update.mjs [--candidates 文件]');
 const today = dayOf(0), WINDOWS = [1, 3, 7, 30];
 
-// GitHub 搜索一分钟最多 30 次，所以每次之间歇一下；失败重试两次
-async function search(q, page = 1, per = 100) {
+const FULL = process.argv.includes('--full'), TOP = 60, BUDGET = 880;   // Actions 一小时只给 1000 次查询
+
+// GitHub 搜索一分钟最多 30 次，所以每次之间歇一下；失败重试三次
+async function search(q, page = 1) {
   for (let i = 0; ; i++) {
     await nap(2300);
     try {
-      const r = gh('-X', 'GET', 'search/repositories', '-f', 'q=' + q, '-f', 'sort=stars', '-f', 'per_page=' + per, '-f', 'page=' + page);
+      const r = gh('-X', 'GET', 'search/repositories', '-f', 'q=' + q, '-f', 'sort=stars', '-f', 'per_page=100', '-f', 'page=' + page);
       if (r.incomplete_results && i < 2) continue;
       return r.items;
-    } catch (e) { if (i >= 2) throw e; await nap(20000); }
+    } catch (e) { if (i >= 3) throw e; await nap(20000); }
   }
 }
 
-const catalog = read('catalog.json'), seen = read('seen.json', {}), old = read('apps.json', {apps: []});
-const ids = catalog.map(a => a.id);
+const catalog = read('catalog.json'), seen = read('seen.json', {}), old = read('apps.json', {apps: []}), last = read('board.json', {repos: {}});
+const ids = catalog.map(a => a.id), key = r => r.toLowerCase();
 if (new Set(ids).size !== ids.length || ids.some(i => !/^[a-z0-9]+$/.test(i) || /^(license|log|find|add)$/.test(i))) throw Error('catalog.json 里的 id 重复或不合规');
-for (const a of catalog) for (const p of [a.id + '-0', ...a.shots]) if (!fs.existsSync(`img/${p}.webp`)) throw Error(`缺图 img/${p}.webp`);
+if (new Set(catalog.map(a => key(a.repo))).size !== ids.length) throw Error('catalog.json 里有重复的项目');
+for (const a of catalog) for (const p of [a.id + '-0', a.id + '-f', ...a.shots]) if (!fs.existsSync(`img/${p}.webp`)) throw Error(`缺图 img/${p}.webp`);
 
-// 1. 抓星数
-const BAD = /nsfw|porn|hentai|uncensored|18\+|\bsex|jailbreak|破甲|破限|crack|keygen|piracy|cheat|aimbot|exploit|pentest|渗透/i;   // 这类不碰
-const found = new Map(), put = r => { if (mine.includes(r.full_name) || !BAD.test([r.full_name, r.description, ...(r.topics || [])].join(' '))) found.set(r.full_name.toLowerCase(), r); };
-const mine = catalog.map(a => a.repo);
+// 1. App 里的项目：抓最新星数
+const found = new Map(), put = r => found.set(key(r.full_name), r), mine = catalog.map(a => a.repo);
 for (let i = 0; i < mine.length; i += 5) (await search(mine.slice(i, i + 5).map(r => 'repo:' + r).join(' '))).forEach(put);
-if (!mine.some(r => found.has(r.toLowerCase()))) throw Error('一个项目都没抓到，今天不更新');
-const got = new Set(mine.map(r => r.toLowerCase()).filter(r => found.has(r)));
+if (!mine.some(r => found.has(key(r)))) throw Error('一个项目都没抓到，今天不更新');
 
-// 2. 顺便记一大批热门项目的星数，用来发现突然涨起来的
-const pool = async (q, pages) => { for (let p = 1; p <= pages; p++) { const l = await search(q, p); l.forEach(put); if (l.length < 100) break; } };
-const fresh = dayOf(60);
-try {
-  await pool('stars:>45000 archived:false', 10);
-  await pool('stars:20000..45000 archived:false', 10);
-  await pool(`created:>${fresh} stars:>300 archived:false`, 5);
-} catch (e) { console.log('热门项目没抓全，先用抓到的：' + String(e.message).slice(0, 200)); }
-
-const snap = {};
-for (const [k, r] of [...found].sort((a, b) => a[0] < b[0] ? -1 : 1)) snap[k] = r.stargazers_count;
-if (!OUT) write(`days/${today}.json`, snap, 0);
-if (!OUT) for (const f of fs.readdirSync('days')) if (f.slice(0, 10) < dayOf(40)) fs.rmSync('days/' + f);
-
-// 3. 算涨星。先用 GitHub 官方的每日涨星记录（stargazers/history，按周一条，days 从周日起每天一个数），
-// 加的是今天之前整 N 天；拿不到再用自己每天记的星数相减：只认正好那天的，7 天、30 天允许差一天。没有就是没有，不估
-function history(repo) {
-  try {
-    const day = {}, out = {};
-    for (const w of gh(`repos/${repo}/stargazers/history?per_page=6`)) w.days.forEach((n, i) => { day[new Date((w.week + i * 86400) * 1000).toISOString().slice(0, 10)] = n; });
-    for (const n of WINDOWS) { const l = Array.from({length: n}, (_, i) => day[dayOf(i + 1)]); if (l.every(Number.isInteger)) out[n] = l.reduce((a, b) => a + b, 0); }
-    console.log(`${repo} 最近 7 天每天：` + Array.from({length: 7}, (_, i) => day[dayOf(i + 1)]).join(' '));
-    return out;
-  } catch (e) { console.log(`${repo} 没拿到涨星记录：` + String(e.stderr || e.message).slice(0, 160)); return {}; }
+// 2. 扫一遍全 GitHub 的热门和新项目。一次搜索最多给 1000 个，所以按星数从高到低一段一段取
+const scan = FULL || last.day !== today;
+async function pool(q, lo) {
+  for (let hi = 1e7; hi >= lo;) {
+    let min = hi, n = 0;
+    for (let p = 1; p <= 10; p++) { const l = await search(`stars:${lo}..${hi} archived:false ${q}`, p); l.forEach(put); n += l.length; if (l.length) min = l.at(-1).stargazers_count; if (l.length < 100) return; }
+    hi = min < hi ? min : hi - 1;
+  }
 }
-const past = Object.fromEntries(WINDOWS.map(n => [n, [read(`days/${dayOf(n)}.json`), n >= 7 ? read(`days/${dayOf(n + 1)}.json`) : null].filter(Boolean)]));
-const grew = (repo, n) => { const k = repo.toLowerCase(), was = past[n].find(d => k in d); return was && k in snap ? snap[k] - was[k] : null; };
+const repos = {};   // 今天查过涨星的：{小写名: {repo, star, inc, …}}
+if (scan) {
+  await pool(`created:>${dayOf(31)}`, 200);
+  await pool(`created:${dayOf(200)}..${dayOf(31)}`, 1500);
+  await pool('', 20000);
+  await pool(`pushed:>${dayOf(30)}`, 5000);
+  const snap = {};
+  for (const [k, r] of [...found].sort((a, b) => a[0] < b[0] ? -1 : 1)) snap[k] = r.stargazers_count;
+  write(`days/${today}.json`, snap, 0);
+  for (const f of fs.readdirSync('days')) if (f.slice(0, 10) < dayOf(40)) fs.rmSync('days/' + f);
+} else Object.assign(repos, last.repos);
 
-if (!OUT) {
+// 3. 真实涨星：GitHub 官方的每日涨星记录（stargazers/history，按周一条，days 从周日起每天一个数），
+// 加的是今天之前整 N 天。项目建好之前的日子算 0；别的缺了就是没有，不估
+let asked = 0, failed = 0;
+function history(r) {
+  asked++;
+  try {
+    const day = {}, out = {}, born = r.created_at.slice(0, 10);
+    for (const w of gh(`repos/${r.full_name}/stargazers/history?per_page=6`)) w.days.forEach((n, i) => { day[new Date((w.week + i * 86400) * 1000).toISOString().slice(0, 10)] = n; });
+    for (const n of WINDOWS) { const l = Array.from({length: n}, (_, i) => day[dayOf(i + 1)] ?? (dayOf(i + 1) < born ? 0 : null)); if (l.every(Number.isInteger)) out[n] = l.reduce((a, b) => a + b, 0); }
+    return out;
+  } catch (e) { failed++; console.log(`${r.full_name} 没拿到涨星记录：` + String(e.stderr || e.message).slice(0, 120)); return {}; }
+}
+const check = k => { const r = found.get(k); if (r && !repos[k]?.inc?.[30] && asked < BUDGET + 60) repos[k] = {inc: history(r)}; };
+mine.map(key).forEach(check);
+if (scan) {
+  // 一万多个项目没法都查，先估谁涨得多：昨天、上周、上月记的星数相减；新项目看平均每天多少星；昨天榜上的接着查
+  const days = [...found.values()].map(r => ({k: key(r.full_name), star: r.stargazers_count, age: Math.max(1, (now - Date.parse(r.created_at)) / 864e5)}));
+  const past = Object.fromEntries(WINDOWS.map(n => [n, read(`days/${dayOf(n)}.json`, {})]));
+  const top = (score, n) => days.map(d => [score(d), d.k]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
+  const order = [read('watch.json', []).map(key), ...WINDOWS.map(n => top(d => last.repos[d.k]?.inc?.[n] || 0, 120)),
+    ...WINDOWS.map(n => top(d => d.k in past[n] ? d.star - past[n][d.k] : 0, 200)), ...[1, 3, 7, 30].map(n => top(d => d.star / Math.max(d.age, n), 200))];
+  for (let i = 0; i < Math.max(...order.map(l => l.length)); i++) for (const l of order) if (l[i] && asked < BUDGET) check(l[i]);
+  if (failed > asked / 5) throw Error(`涨星记录 ${asked} 个里有 ${failed} 个没拿到，今天的榜不准，不更新`);
+}
+for (const k in repos) { const r = found.get(k); if (r) Object.assign(repos[k], {repo: r.full_name, star: r.stargazers_count, born: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10), lang: r.language, home: r.homepage || '', about: (r.description || '').slice(0, 300)}); }
+
+// 4. 五个榜，每个前 60 名；总榜按总星数。seen.json 里的（恶意、破解、色情这类）不上榜
+const rank = score => Object.keys(repos).filter(k => !(k in seen) && score(repos[k]) > 0).sort((a, b) => score(repos[b]) - score(repos[a]) || (a < b ? -1 : 1)).slice(0, TOP);
+if (scan) for (const [k, r] of [...found].sort((a, b) => b[1].stargazers_count - a[1].stargazers_count).slice(0, TOP)) repos[k] ??= {repo: r.full_name, star: r.stargazers_count, born: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10), lang: r.language, home: r.homepage || '', about: (r.description || '').slice(0, 300), inc: {}};
+const lists = {...Object.fromEntries(WINDOWS.map(n => [n, rank(r => r.inc[n] || 0)])), all: rank(r => r.star)};
+write('board.json', {day: today, at: now.toISOString(), scanned: scan ? found.size : last.scanned, checked: Object.keys(repos).length, lists, repos}, 0);
+
+// 5. App 读的数据
 const cn = d => `${+d.slice(5, 7)} 月 ${+d.slice(8, 10)} 日`;
 const apps = catalog.map(a => {
-  const {repo, ...rest} = a, r = found.get(repo.toLowerCase()), was = old.apps.find(x => x.id === a.id);
+  const {repo, ...rest} = a, r = found.get(key(repo)), was = old.apps.find(x => x.id === a.id);
   if (!r) { console.log('这次没抓到，沿用上次的：' + repo); return was ? {...rest, star: was.star, on: was.on, upd: was.upd, inc: {}} : null; }
-  const inc = history(repo); for (const n of WINDOWS) if (!(n in inc)) { const v = grew(repo, n); if (v !== null) inc[n] = v; }
-  return {...rest, star: r.stargazers_count, on: cn(today), upd: r.pushed_at.slice(0, 10), inc};
+  return {...rest, star: r.stargazers_count, on: cn(today), upd: r.pushed_at.slice(0, 10), inc: repos[key(repo)]?.inc || {}};
 }).filter(Boolean);
 write('apps.json', {v: 1, at: now.toISOString(), day: cn(today), apps});
-console.log(`${today}：App 里 ${apps.length} 个，记了 ${found.size} 个项目的星数`);
-console.log(apps.map(a => `${a.name} ${a.star} ${JSON.stringify(a.inc)}`).join('\n'));
-} else {
-// 4. 候选：不在 App 里、也没被筛掉过的。涨得快的和新冒头的在前
-const cand = [...found.values()].filter(r => !got.has(r.full_name.toLowerCase()) && !(r.full_name.toLowerCase() in seen) && !r.fork).map(r => ({
-  repo: r.full_name, star: r.stargazers_count, up1: grew(r.full_name, 1), up7: grew(r.full_name, 7), created: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10),
-  lang: r.language, license: r.license?.spdx_id || null, home: r.homepage || '', about: (r.description || '').slice(0, 200), topics: (r.topics || []).slice(0, 8),
-}));
-const age = c => Math.max(1, (now - Date.parse(c.created)) / 864e5);
-const heat = c => c.up7 ?? (c.up1 !== null ? c.up1 * 7 : c.created >= fresh ? c.star / age(c) * 7 : 0);
-cand.sort((a, b) => heat(b) - heat(a) || b.star - a.star);
-write(OUT, {at: now.toISOString(), list: cand.slice(0, 150)});
-console.log(`候选 ${cand.length} 个，写了前 150 个到 ${OUT}`);
-}
+
+const have = new Set(mine.map(key));
+console.log(`${today}：扫了 ${found.size} 个，查了 ${asked} 个的涨星（${failed} 个没拿到），App 里 ${apps.length} 个`);
+for (const n in lists) console.log(`${n} 榜前 20 里还没写介绍的：` + (lists[n].slice(0, 20).filter(k => !have.has(k)).join(' ') || '没有'));
