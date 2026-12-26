@@ -53,7 +53,17 @@ for (const [k, r] of [...found].sort((a, b) => a[0] < b[0] ? -1 : 1)) snap[k] = 
 if (!OUT) write(`days/${today}.json`, snap, 0);
 if (!OUT) for (const f of fs.readdirSync('days')) if (f.slice(0, 10) < dayOf(40)) fs.rmSync('days/' + f);
 
-// 3. 算涨星。只认正好那天的记录；7 天、30 天允许差一天。没有就是没有，不估
+// 3. 算涨星。先用 GitHub 官方的每日涨星记录（stargazers/history，按周一条，days 从周日起每天一个数），
+// 加的是今天之前整 N 天；拿不到再用自己每天记的星数相减：只认正好那天的，7 天、30 天允许差一天。没有就是没有，不估
+function history(repo) {
+  try {
+    const day = {}, out = {};
+    for (const w of gh(`repos/${repo}/stargazers/history?per_page=6`)) w.days.forEach((n, i) => { day[new Date((w.week + i * 86400) * 1000).toISOString().slice(0, 10)] = n; });
+    for (const n of WINDOWS) { const l = Array.from({length: n}, (_, i) => day[dayOf(i + 1)]); if (l.every(Number.isInteger)) out[n] = l.reduce((a, b) => a + b, 0); }
+    console.log(`${repo} 最近 7 天每天：` + Array.from({length: 7}, (_, i) => day[dayOf(i + 1)]).join(' '));
+    return out;
+  } catch (e) { console.log(`${repo} 没拿到涨星记录：` + String(e.stderr || e.message).slice(0, 160)); return {}; }
+}
 const past = Object.fromEntries(WINDOWS.map(n => [n, [read(`days/${dayOf(n)}.json`), n >= 7 ? read(`days/${dayOf(n + 1)}.json`) : null].filter(Boolean)]));
 const grew = (repo, n) => { const k = repo.toLowerCase(), was = past[n].find(d => k in d); return was && k in snap ? snap[k] - was[k] : null; };
 
@@ -62,7 +72,7 @@ const cn = d => `${+d.slice(5, 7)} 月 ${+d.slice(8, 10)} 日`;
 const apps = catalog.map(a => {
   const {repo, ...rest} = a, r = found.get(repo.toLowerCase()), was = old.apps.find(x => x.id === a.id);
   if (!r) { console.log('这次没抓到，沿用上次的：' + repo); return was ? {...rest, star: was.star, on: was.on, upd: was.upd, inc: {}} : null; }
-  const inc = {}; for (const n of WINDOWS) { const v = grew(repo, n); if (v !== null) inc[n] = v; }
+  const inc = history(repo); for (const n of WINDOWS) if (!(n in inc)) { const v = grew(repo, n); if (v !== null) inc[n] = v; }
   return {...rest, star: r.stargazers_count, on: cn(today), upd: r.pushed_at.slice(0, 10), inc};
 }).filter(Boolean);
 write('apps.json', {v: 1, at: now.toISOString(), day: cn(today), apps});
