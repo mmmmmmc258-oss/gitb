@@ -31,7 +31,8 @@ const catalog = read('catalog.json'), seen = read('seen.json', {}), old = read('
 const ids = catalog.map(a => a.id), key = r => r.toLowerCase();
 if (new Set(ids).size !== ids.length || ids.some(i => !/^[a-z0-9]+$/.test(i) || /^(license|log|find|add)$/.test(i))) throw Error('catalog.json 里的 id 重复或不合规');
 if (new Set(catalog.map(a => key(a.repo))).size !== ids.length) throw Error('catalog.json 里有重复的项目');
-for (const a of catalog) for (const p of [a.id + '-0', a.id + '-f', ...a.shots]) if (!fs.existsSync(`img/${p}.webp`)) throw Error(`缺图 img/${p}.webp`);
+const DRAWN = 'powertoys excalidraw localsend readest squoosh handbrake organicmaps'.split(' ');   // 这几个的头像直接画在 App 里，没有图片
+for (const a of catalog) for (const p of [a.id + '-0', ...(DRAWN.includes(a.id) ? [] : [a.id + '-f']), ...a.shots]) if (!fs.existsSync(`img/${p}.webp`)) throw Error(`缺图 img/${p}.webp`);
 
 // 1. App 里的项目：抓最新星数
 const found = new Map(), put = r => found.set(key(r.full_name), r), mine = catalog.map(a => a.repo);
