@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-26T08:48:00.036Z",
+ "at": "2026-12-26T09:03:39.683Z",
  "day": "12 月 26 日",
  "apps": [
   {
@@ -33,7 +33,7 @@
    ],
    "tip": "Windows 里没装中文文字识别的话，要先补装才认得中文。",
    "url": "https://github.com/microsoft/PowerToys",
-   "star": 143008,
+   "star": 143009,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {}
@@ -99,7 +99,7 @@
    ],
    "go": "https://excalidraw.com",
    "url": "https://github.com/excalidraw/excalidraw",
-   "star": 138090,
+   "star": 138091,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {}
@@ -154,7 +154,7 @@
    ],
    "go": "https://apps.apple.com/app/id1661733229",
    "url": "https://github.com/localsend/localsend",
-   "star": 106385,
+   "star": 106387,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {}
