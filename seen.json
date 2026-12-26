@@ -12,5 +12,13 @@
  "margbug01/mydouyin": "2026-12-26 绕过限制、版权不清或炒币类，不收",
  "reukix/reloc": "2026-12-26 绕过限制、版权不清或炒币类，不收",
  "11charts/11charts-app": "2026-12-26 绕过限制、版权不清或炒币类，不收",
- "51bodila/quant-trading-math": "2026-12-26 绕过限制、版权不清或炒币类，不收"
+ "51bodila/quant-trading-math": "2026-12-26 绕过限制、版权不清或炒币类，不收",
+ "fursonek/smooth": "2026-12-26 官方说明写了没有签名，Windows 会弹安全提醒",
+ "huhdept/winrust": "2026-12-26 官方说明写了没有签名，Windows 会弹安全提醒，还会关掉系统自带的搜索和任务栏",
+ "koimsurai/arke": "2026-12-26 官方说明写了没有签名，Windows 会弹安全提醒",
+ "walidboulanouar/freefall": "2026-12-26 官方说明写了没有签名，Windows 会弹安全提醒",
+ "gelenmedya/rustyfiles": "2026-12-26 官方说明写了微软杀毒会把它报成木马（作者说是误报）",
+ "nousresearch/hermes-agent": "2026-12-26 官方说明写了杀毒软件会把它带的文件报成恶意程序（作者说是误报）",
+ "twobirdsfly/hentai-park": "2026-12-26 成人内容",
+ "debpalash/voicestudio": "2026-12-26 官方说明写了苹果电脑会提示“已损坏，打不开”，要用户绕过安全检查"
 }
