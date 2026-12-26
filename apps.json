@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-26T12:52:59.432Z",
+ "at": "2026-12-26T15:26:42.986Z",
  "day": "12 月 26 日",
  "apps": [
   {
@@ -33,7 +33,7 @@
    ],
    "tip": "Windows 里没装中文文字识别的话，要先补装才认得中文。",
    "url": "https://github.com/microsoft/PowerToys",
-   "star": 143029,
+   "star": 143036,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -104,7 +104,7 @@
    ],
    "go": "https://excalidraw.com",
    "url": "https://github.com/excalidraw/excalidraw",
-   "star": 138098,
+   "star": 138103,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
@@ -164,14 +164,14 @@
    ],
    "go": "https://apps.apple.com/app/id1661733229",
    "url": "https://github.com/localsend/localsend",
-   "star": 106427,
+   "star": 106468,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
     "1": 226,
     "3": 704,
     "7": 1638,
-    "30": 5685
+    "30": 5684
    }
   },
   {
@@ -229,7 +229,7 @@
    ],
    "go": "https://apps.apple.com/app/id6738622779",
    "url": "https://github.com/readest/readest",
-   "star": 27778,
+   "star": 27783,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -338,9 +338,9 @@
     "把视频拖进去，选个档位，点 Start"
    ],
    "url": "https://handbrake.fr/downloads.php",
-   "star": 25568,
+   "star": 25572,
    "on": "12 月 26 日",
-   "upd": "2026-12-24",
+   "upd": "2026-12-26",
    "inc": {
     "1": 19,
     "3": 65,
@@ -379,7 +379,7 @@
    ],
    "go": "https://apps.apple.com/app/id1567437057",
    "url": "https://github.com/organicmaps/organicmaps",
-   "star": 16449,
+   "star": 16452,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -419,7 +419,7 @@
    ],
    "go": "https://apps.apple.com/app/id1315599797",
    "url": "https://github.com/laurent22/joplin",
-   "star": 57824,
+   "star": 57826,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -459,7 +459,7 @@
    ],
    "go": "https://apps.apple.com/app/id1137397744",
    "url": "https://github.com/bitwarden/clients",
-   "star": 14536,
+   "star": 14540,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
@@ -500,14 +500,14 @@
    ],
    "go": "https://apps.apple.com/app/id1542026904",
    "url": "https://github.com/ente/ente",
-   "star": 31365,
+   "star": 31369,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
     "1": 40,
     "3": 99,
     "7": 215,
-    "30": 928
+    "30": 927
    }
   },
   {
@@ -582,7 +582,7 @@
    ],
    "go": "https://apps.apple.com/app/id6502579498",
    "url": "https://github.com/a-ghorbani/pocketpal-ai",
-   "star": 10754,
+   "star": 10757,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -663,7 +663,7 @@
    ],
    "go": "https://apps.apple.com/app/id650377962",
    "url": "https://github.com/videolan/vlc-ios",
-   "star": 20956,
+   "star": 20959,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -703,7 +703,7 @@
    ],
    "go": "https://bentopdf.com",
    "url": "https://github.com/alam00000/bentopdf",
-   "star": 16841,
+   "star": 16842,
    "on": "12 月 26 日",
    "upd": "2026-12-23",
    "inc": {
@@ -746,7 +746,7 @@
    "url": "https://github.com/VERT-sh/VERT",
    "star": 16470,
    "on": "12 月 26 日",
-   "upd": "2026-11-27",
+   "upd": "2026-12-26",
    "inc": {
     "1": 4,
     "3": 17,
@@ -785,7 +785,7 @@
    ],
    "go": "https://qwerty.kaiyi.cool",
    "url": "https://github.com/RealKai42/qwerty-learner",
-   "star": 24329,
+   "star": 24330,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -906,7 +906,7 @@
    ],
    "go": "https://jspaint.app",
    "url": "https://github.com/1j01/jspaint",
-   "star": 7946,
+   "star": 7947,
    "on": "12 月 26 日",
    "upd": "2026-07-19",
    "inc": {
@@ -988,7 +988,7 @@
    ],
    "tip": "它的功能很多，只用截图和录屏就够了，别的可以不管。",
    "url": "https://apps.microsoft.com/detail/9nblggh4z1sp",
-   "star": 42692,
+   "star": 42698,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1027,7 +1027,7 @@
     "有手绘板就插上，直接能用"
    ],
    "url": "https://krita.org/en/download/",
-   "star": 11061,
+   "star": 11062,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1107,7 +1107,7 @@
     "拖着天空转，点一颗星看它的名字"
    ],
    "url": "https://stellarium.org",
-   "star": 10275,
+   "star": 10276,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1148,7 +1148,7 @@
    ],
    "tip": "看 Word、Excel 这类文件，可能要另外装插件。",
    "url": "https://apps.microsoft.com/detail/9nv4bs3l1h4s",
-   "star": 26496,
+   "star": 26500,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
