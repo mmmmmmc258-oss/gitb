@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-26T09:55:40.337Z",
+ "at": "2026-12-26T12:52:59.432Z",
  "day": "12 月 26 日",
  "apps": [
   {
@@ -33,7 +33,7 @@
    ],
    "tip": "Windows 里没装中文文字识别的话，要先补装才认得中文。",
    "url": "https://github.com/microsoft/PowerToys",
-   "star": 143012,
+   "star": 143029,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -104,7 +104,7 @@
    ],
    "go": "https://excalidraw.com",
    "url": "https://github.com/excalidraw/excalidraw",
-   "star": 138094,
+   "star": 138098,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
@@ -164,14 +164,14 @@
    ],
    "go": "https://apps.apple.com/app/id1661733229",
    "url": "https://github.com/localsend/localsend",
-   "star": 106394,
+   "star": 106427,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
-    "1": 227,
-    "3": 706,
-    "7": 1640,
-    "30": 5687
+    "1": 226,
+    "3": 704,
+    "7": 1638,
+    "30": 5685
    }
   },
   {
@@ -229,7 +229,7 @@
    ],
    "go": "https://apps.apple.com/app/id6738622779",
    "url": "https://github.com/readest/readest",
-   "star": 27773,
+   "star": 27778,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -338,7 +338,7 @@
     "把视频拖进去，选个档位，点 Start"
    ],
    "url": "https://handbrake.fr/downloads.php",
-   "star": 25562,
+   "star": 25568,
    "on": "12 月 26 日",
    "upd": "2026-12-24",
    "inc": {
@@ -379,7 +379,7 @@
    ],
    "go": "https://apps.apple.com/app/id1567437057",
    "url": "https://github.com/organicmaps/organicmaps",
-   "star": 16448,
+   "star": 16449,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -419,7 +419,7 @@
    ],
    "go": "https://apps.apple.com/app/id1315599797",
    "url": "https://github.com/laurent22/joplin",
-   "star": 57821,
+   "star": 57824,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -459,7 +459,7 @@
    ],
    "go": "https://apps.apple.com/app/id1137397744",
    "url": "https://github.com/bitwarden/clients",
-   "star": 14535,
+   "star": 14536,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
@@ -500,14 +500,14 @@
    ],
    "go": "https://apps.apple.com/app/id1542026904",
    "url": "https://github.com/ente/ente",
-   "star": 31364,
+   "star": 31365,
    "on": "12 月 26 日",
    "upd": "2026-12-25",
    "inc": {
     "1": 40,
-    "3": 100,
-    "7": 216,
-    "30": 929
+    "3": 99,
+    "7": 215,
+    "30": 928
    }
   },
   {
@@ -582,7 +582,7 @@
    ],
    "go": "https://apps.apple.com/app/id6502579498",
    "url": "https://github.com/a-ghorbani/pocketpal-ai",
-   "star": 10749,
+   "star": 10754,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -663,7 +663,7 @@
    ],
    "go": "https://apps.apple.com/app/id650377962",
    "url": "https://github.com/videolan/vlc-ios",
-   "star": 20955,
+   "star": 20956,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -703,7 +703,7 @@
    ],
    "go": "https://bentopdf.com",
    "url": "https://github.com/alam00000/bentopdf",
-   "star": 16839,
+   "star": 16841,
    "on": "12 月 26 日",
    "upd": "2026-12-23",
    "inc": {
@@ -744,7 +744,7 @@
    ],
    "go": "https://vert.sh",
    "url": "https://github.com/VERT-sh/VERT",
-   "star": 16468,
+   "star": 16470,
    "on": "12 月 26 日",
    "upd": "2026-11-27",
    "inc": {
@@ -785,7 +785,7 @@
    ],
    "go": "https://qwerty.kaiyi.cool",
    "url": "https://github.com/RealKai42/qwerty-learner",
-   "star": 24327,
+   "star": 24329,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -826,7 +826,7 @@
    ],
    "go": "https://howtocook.aiursoft.com",
    "url": "https://github.com/Anduin2017/HowToCook",
-   "star": 105078,
+   "star": 105082,
    "on": "12 月 26 日",
    "upd": "2026-12-20",
    "inc": {
@@ -866,7 +866,7 @@
    ],
    "go": "https://lichess.org",
    "url": "https://github.com/lichess-org/lila",
-   "star": 19199,
+   "star": 19200,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -988,7 +988,7 @@
    ],
    "tip": "它的功能很多，只用截图和录屏就够了，别的可以不管。",
    "url": "https://apps.microsoft.com/detail/9nblggh4z1sp",
-   "star": 42688,
+   "star": 42692,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1027,7 +1027,7 @@
     "有手绘板就插上，直接能用"
    ],
    "url": "https://krita.org/en/download/",
-   "star": 11060,
+   "star": 11061,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1067,7 +1067,7 @@
     "选中一本，点“转换书籍”，挑要的格式"
    ],
    "url": "https://calibre-ebook.com/zh_CN/download_windows",
-   "star": 26869,
+   "star": 26871,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
@@ -1148,7 +1148,7 @@
    ],
    "tip": "看 Word、Excel 这类文件，可能要另外装插件。",
    "url": "https://apps.microsoft.com/detail/9nv4bs3l1h4s",
-   "star": 26495,
+   "star": 26496,
    "on": "12 月 26 日",
    "upd": "2026-12-26",
    "inc": {
