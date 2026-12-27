@@ -1,7 +1,11 @@
 name: 每天更新
 on:
   schedule:
-    - cron: '23 10 * * *'   # 太平洋时间冬天 2:23、夏天 3:23
+    # GitHub 的定时常常晚好几个小时，所以一天排四次。当天第一次才全扫，后面几次只刷新星数，很快
+    - cron: '7 3 * * *'
+    - cron: '37 5 * * *'
+    - cron: '7 8 * * *'
+    - cron: '23 10 * * *'
   workflow_dispatch:
   push:
     branches: [main]

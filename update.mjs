@@ -83,6 +83,8 @@ if (scan) {
     ...WINDOWS.map(n => top(d => d.k in past[n] ? d.star - past[n][d.k] : 0, 200)), ...[1, 3, 7, 30].map(n => top(d => d.star / Math.max(d.age, n), 200))];
   for (let i = 0; i < Math.max(...order.map(l => l.length)); i++) for (const l of order) if (l[i] && asked < BUDGET) check(l[i]);
   if (failed > asked / 5) throw Error(`涨星记录 ${asked} 个里有 ${failed} 个没拿到，今天的榜不准，不更新`);
+  const got = Object.values(repos).filter(r => 1 in r.inc).length;
+  if (got < asked * .8) throw Error(`昨天的涨星只有 ${got}/${asked} 个项目有，GitHub 可能还没算完，等下一次再跑`);
 }
 for (const k in repos) { const r = found.get(k); if (r) Object.assign(repos[k], {repo: r.full_name, star: r.stargazers_count, born: r.created_at.slice(0, 10), pushed: r.pushed_at.slice(0, 10), lang: r.language, home: r.homepage || '', about: (r.description || '').slice(0, 300)}); }
 
