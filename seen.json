@@ -20,5 +20,9 @@
  "gelenmedya/rustyfiles": "2026-12-26 官方说明写了微软杀毒会把它报成木马（作者说是误报）",
  "nousresearch/hermes-agent": "2026-12-26 官方说明写了杀毒软件会把它带的文件报成恶意程序（作者说是误报）",
  "twobirdsfly/hentai-park": "2026-12-26 成人内容",
- "debpalash/voicestudio": "2026-12-26 官方说明写了苹果电脑会提示“已损坏，打不开”，要用户绕过安全检查"
+ "debpalash/voicestudio": "2026-12-26 官方说明写了苹果电脑会提示“已损坏，打不开”，要用户绕过安全检查",
+ "thornminister31/lossless-scaling-desktop": "2026-12-27 冒充付费软件 Lossless Scaling 的下载站，教人关掉系统安全拦截，疑似恶意",
+ "arezoumarita2-spec/ai-image-video-generators-no-filter": "2026-12-27 成人内容推广",
+ "user-fpj/-nsfw-ai-image-video-generator": "2026-12-27 成人内容推广",
+ "jualatikah/rob": "2026-12-27 假装成 GitHub 下载页，5 秒后跳到外挂网站，疑似恶意"
 }

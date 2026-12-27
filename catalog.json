@@ -2644,5 +2644,184 @@
    "接上你常用的聊天软件，发条消息试试"
   ],
   "url": "https://openclaw.ai"
+ },
+ {
+  "id": "agentreach",
+  "repo": "Panniantong/Agent-Reach",
+  "added": "2026-12-27",
+  "by": "Panniantong",
+  "cov": [
+   480,
+   "#17324D",
+   "AI 也能刷小红书"
+  ],
+  "name": "Agent Reach",
+  "kind": "pc",
+  "say": "让 AI 替你翻小红书、B 站",
+  "what": "给 Codex、Claude Code 这些 AI 装上“眼睛”：小红书、B 站、YouTube、Reddit 上的内容，它能搜、能读，不只是看个标题。",
+  "talk": [],
+  "can": [
+   "一次装好，好多网站都能看",
+   "免费，装在自己电脑上",
+   "中文说明；也有不用装的网页云端版"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：帮我看看小红书上大家怎么评价××"
+  ],
+  "url": "https://agent-reach.ai"
+ },
+ {
+  "id": "bloodbrowser",
+  "repo": "context-dot-dev/blood-browser",
+  "added": "2026-12-27",
+  "by": "context-dot-dev",
+  "cov": [
+   480,
+   "#DDF3E4",
+   "一个文件就是浏览器"
+  ],
+  "name": "Blood Browser",
+  "kind": "pc",
+  "say": "让 AI 打开网页，自己截图",
+  "what": "一个没有窗口的浏览器，只有一个文件，给 AI 和程序用。给它网址，它就把网页内容取回来，或者截成图。",
+  "talk": [],
+  "can": [
+   "不用另外装 Chrome",
+   "能取文字，能截图",
+   "给开发者用，自己上网看不了"
+  ],
+  "shots": [
+   "bloodbrowser-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "让 AI 用它打开一个网页，截张图试试"
+  ],
+  "url": "https://bloodbrowser.context.dev"
+ },
+ {
+  "id": "everything",
+  "repo": "HeyPuter/everything",
+  "added": "2026-12-27",
+  "by": "HeyPuter",
+  "cov": [
+   480,
+   "#FFD9E4",
+   "收费软件免费重做一遍"
+  ],
+  "name": "Everything",
+  "kind": "web",
+  "say": "表格、修图、画图，不想花钱买",
+  "what": "一个很大的计划：把常见的收费软件都重做一遍，免费给大家用。表格、文档、幻灯片、白板已经能在网页里试。",
+  "talk": [],
+  "can": [
+   "能代替 Excel、Word 这类软件",
+   "很多点“Try it”就能在网页里用",
+   "英文；还在做，功能不一定全"
+  ],
+  "shots": [
+   "everything-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”",
+   "往下翻，找到想用的软件",
+   "点它旁边的 Try it"
+  ],
+  "go": "https://github.com/HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything"
+ },
+ {
+  "id": "ftlc",
+  "repo": "rysana-os/ftlc",
+  "added": "2026-12-27",
+  "by": "rysana-os",
+  "cov": [
+   480,
+   "#3B2A7A",
+   "C 语言程序更快做出来"
+  ],
+  "name": "FTLC",
+  "kind": "pc",
+  "say": "写 C 语言的人，嫌等得太久",
+  "what": "把 C 和 C++ 代码变成能运行的程序的工具，主打快。写错了会说清楚错在哪，有的还能自动改。给程序员用的。",
+  "talk": [],
+  "can": [
+   "不用再装别的东西",
+   "出错提示写得清楚",
+   "Linux 上最稳，Windows 和苹果电脑还在试验"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "让 AI 用它编译一个小程序试试"
+  ],
+  "url": "https://rysana.com/ftlc"
+ },
+ {
+  "id": "mineru",
+  "repo": "opendatalab/MinerU",
+  "added": "2026-12-27",
+  "by": "opendatalab",
+  "cov": [
+   480,
+   "#FFE3C8",
+   "PDF 内容完整取出来"
+  ],
+  "name": "MinerU",
+  "kind": "pc",
+  "say": "PDF 里的表格，复制出来全乱了",
+  "what": "把 PDF、扫描件、Word 里的内容完整取出来，表格、公式、图片都认得，整理成 AI 看得懂的文字。",
+  "talk": [],
+  "can": [
+   "扫描的图片也能认字",
+   "表格和公式能还原",
+   "有中文说明，也有网页版能先试"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "把 PDF 给它，说：转成文字，表格留着"
+  ],
+  "url": "https://github.com/opendatalab/MinerU"
+ },
+ {
+  "id": "noca",
+  "repo": "NVIDIA/NOCA",
+  "added": "2026-12-27",
+  "by": "NVIDIA",
+  "cov": [
+   480,
+   "#EADCFB",
+   "AI 操作电脑每步都有记录"
+  ],
+  "name": "NVIDIA NOCA",
+  "kind": "pc",
+  "say": "研究怎么让 AI 放心操作电脑",
+  "what": "英伟达做的研究工具：让 AI 去操作另一台隔开的电脑，点软件、开网页、敲命令，每一步都有记录。给研究人员用的。",
+  "talk": [],
+  "can": [
+   "AI 在隔开的地方跑，碰不到你的文件",
+   "每一步都能回头看",
+   "试验阶段，搭起来有点复杂"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "先跑官方的例子，看 AI 怎么操作"
+  ],
+  "url": "https://docs.nvidia.com/noca/docs/overview"
  }
 ]
