@@ -2823,5 +2823,160 @@
    "先跑官方的例子，看 AI 怎么操作"
   ],
   "url": "https://docs.nvidia.com/noca/docs/overview"
+ },
+ {
+  "id": "mmrt",
+  "repo": "chaonengluo1999-prog/mmrt",
+  "added": "2026-12-28",
+  "by": "chaonengluo1999-prog",
+  "cov": [
+   480,
+   "#EADCFB",
+   "手语视频翻成中文"
+  ],
+  "name": "MMRT 手语翻译",
+  "kind": "pc",
+  "say": "看不懂手语，让 AI 念出来",
+  "what": "一个研究项目：给它一段手语视频，它认出手势，翻成中文，再用声音念出来。要自己搭起来跑，普通人现在还不能直接用。",
+  "talk": [],
+  "can": [
+   "手语视频变成中文字",
+   "翻好的话能念出来",
+   "中文说明；要会一点 Python"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "拿一段手语视频试试"
+  ],
+  "url": "https://github.com/chaonengluo1999-prog/mmrt"
+ },
+ {
+  "id": "canadaone",
+  "repo": "canaone-ca/canada-one",
+  "added": "2026-12-28",
+  "by": "canaone-ca",
+  "cov": [
+   480,
+   "#23262E",
+   "刚到加拿大照着清单办"
+  ],
+  "name": "Canada One",
+  "kind": "web",
+  "say": "刚到加拿大，先办哪几件事",
+  "what": "给新到加拿大的人看的小网页。选好你在哪个省，就列出要办的事，办完一件勾一件，还有看病、找房、天气这些小工具。",
+  "talk": [],
+  "can": [
+   "九个小工具，不用装也不用登录",
+   "办事清单能打印",
+   "只有英文和俄文；里面的新闻、房源是演示数据"
+  ],
+  "shots": [
+   "canadaone-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”",
+   "点 New to Canada，选你所在的省",
+   "照着清单一件件办"
+  ],
+  "go": "https://canaone.ca/demo/?lang=en",
+  "url": "https://github.com/canaone-ca/canada-one"
+ },
+ {
+  "id": "spriteforge",
+  "repo": "0x0funky/agent-sprite-forge",
+  "added": "2026-12-28",
+  "by": "0x0funky",
+  "cov": [
+   480,
+   "#DDEBFF",
+   "说句话画出游戏角色"
+  ],
+  "name": "Agent Sprite Forge",
+  "kind": "pc",
+  "say": "想做小游戏，又不会画画",
+  "what": "让 AI 给你画游戏素材：说一句话，就能出角色、动作和地图，还能直接做成在浏览器里玩的小游戏。",
+  "talk": [],
+  "can": [
+   "角色会走、会打，动作连得上",
+   "不用另外买接口，有一个 AI 会员就行",
+   "有简体中文说明；光有 Claude 不会画图，要配 Codex 这类"
+  ],
+  "shots": [
+   "spriteforge-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：画一个会挥剑的狐狸，再做张地图"
+  ],
+  "url": "https://github.com/0x0funky/agent-sprite-forge"
+ },
+ {
+  "id": "dshremote",
+  "repo": "uumit-ai/dsh-uumit-remote",
+  "added": "2026-12-28",
+  "by": "uumit-ai",
+  "cov": [
+   480,
+   "#FFF1BF",
+   "手机连上家里的 AI"
+  ],
+  "name": "DSH 远程访问",
+  "kind": "pc",
+  "say": "人不在电脑前，也能用 DeepSeek",
+  "what": "给 DeepSeek Harness 加的小插件。装好以后，用手机或别的电脑打开一个网址，就能接着用家里电脑上的它。",
+  "talk": [],
+  "can": [
+   "对话、文件、设置都跟电脑上一样",
+   "能管谁可以用",
+   "要先装 DeepSeek Harness，还要注册 UUMit 账号"
+  ],
+  "shots": [
+   "dshremote-1"
+  ],
+  "cap": "项目官方图，中文界面",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "点侧栏底部的手机图标，照提示连接"
+  ],
+  "url": "https://uumit.com/dsh-remote/"
+ },
+ {
+  "id": "openuigallery",
+  "repo": "21ar/open-ui",
+  "added": "2026-12-28",
+  "by": "21ar",
+  "cov": [
+   480,
+   "#17324D",
+   "大牌 App动效随便看"
+  ],
+  "name": "Open UI 动效图库",
+  "kind": "web",
+  "say": "想知道大牌 App 是怎么动的",
+  "what": "收了 500 多个 App 的两千多段界面录像：点一下、滑一下会怎么动，都能看到。做 App 的人可以照着让 AI 做。",
+  "talk": [],
+  "can": [
+   "能按 App、按动作找",
+   "每段都配了给 AI 看的说明",
+   "英文；适合做 App、做网页的人"
+  ],
+  "shots": [
+   "openuigallery-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”",
+   "搜一个你喜欢的 App",
+   "看中哪段，把项目网址发给 AI，让它照着做"
+  ],
+  "go": "https://openui.lol/",
+  "url": "https://github.com/21ar/open-ui"
  }
 ]
