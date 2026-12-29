@@ -27,5 +27,8 @@
  "jualatikah/rob": "2026-12-27 假装成 GitHub 下载页，5 秒后跳到外挂网站，疑似恶意",
  "liteloadercc/liteloadercc": "2026-12-28 官方说明写了 Windows 版没有签名，还会改动别的软件的文件来躲过检测",
  "superdesk-one/superdesk": "2026-12-28 炒币工具",
- "excellencedicanyon/external-rob-run-renz": "2026-12-28 没有任何说明，项目在 GitHub 上已经打不开"
+ "excellencedicanyon/external-rob-run-renz": "2026-12-28 没有任何说明，项目在 GitHub 上已经打不开",
+ "kesnsandi/uncensored-ai-image-video-generator": "2026-12-29 成人内容推广",
+ "jasersandi/ai-girlfriend-photo-video-generator": "2026-12-29 成人内容推广",
+ "zhinea/tinydroid": "2026-12-29 官方说明写了没有签名，Windows 会弹安全提醒，微软杀毒可能会拦"
 }

@@ -2978,5 +2978,126 @@
   ],
   "go": "https://openui.lol/",
   "url": "https://github.com/21ar/open-ui"
+ },
+ {
+  "id": "tinyasr",
+  "repo": "dkaraush/tinyasr",
+  "added": "2026-12-29",
+  "by": "dkaraush",
+  "cov": [
+   480,
+   "#DDF3E4",
+   "说话变成文字"
+  ],
+  "name": "tinyasr",
+  "kind": "web",
+  "say": "录音懒得一句句打成字",
+  "what": "把说话变成文字的小工具，支持 75 种语言，中文也行。每种语言只要下载三十多兆，之后就在你自己的设备上识别。",
+  "talk": [],
+  "can": [
+   "手机、电脑、网页里都能跑",
+   "官网有演示页，打开就能试",
+   "英文；主要给做 App 的人装进自己的软件"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“打开网页”",
+   "选中文，等它下载好",
+   "说句话，看它写得对不对"
+  ],
+  "go": "https://dkaraush.github.io/tinyasr/web/",
+  "url": "https://github.com/dkaraush/tinyasr"
+ },
+ {
+  "id": "databrokers",
+  "repo": "gary23w/f-ck_data_brokers",
+  "added": "2026-12-29",
+  "by": "gary23w",
+  "cov": [
+   480,
+   "#FFD9E4",
+   "叫卖信息的删掉你的资料"
+  ],
+  "name": "f*ck_data_brokers",
+  "kind": "pc",
+  "say": "骚扰电话哪来的？信息被卖了",
+  "what": "帮你给那些倒卖个人信息的公司写信，要求他们删掉你的资料。谁没回、谁拒绝，它都记着，到时候提醒你去催、去投诉。",
+  "talk": [],
+  "can": [
+   "信是现成的，按你所在地的法律写",
+   "不用注册，资料存在自己电脑上",
+   "国外的公司多，国内能处理的只有几家；说明有中文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "填好名字、邮箱和地区，信看过了再发"
+  ],
+  "url": "https://databrokers.dev"
+ },
+ {
+  "id": "kgraph",
+  "repo": "KrisWuli006/k-graph-saas",
+  "added": "2026-12-29",
+  "by": "KrisWuli006",
+  "cov": [
+   480,
+   "#3B2A7A",
+   "公司资料一问就有答案"
+  ],
+  "name": "K-Graph SaaS",
+  "kind": "pc",
+  "say": "公司资料一大堆，问谁都说不清",
+  "what": "把公司的 PDF、Word、网页放进去，它理出谁和谁有关系，画成一张图。你用大白话提问，答案会标明出自哪份文件。",
+  "talk": [],
+  "can": [
+   "每个答案都能点回原文核对",
+   "装在自己公司的电脑或服务器上",
+   "中文界面；要自己搭，还要有 AI 的密钥"
+  ],
+  "shots": [
+   "kgraph-1"
+  ],
+  "cap": "项目官方图，中文界面",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "放几份文件进去，问一个问题试试"
+  ],
+  "url": "https://github.com/KrisWuli006/k-graph-saas"
+ },
+ {
+  "id": "forgeremi",
+  "repo": "beautifulrem/forge-neo-remi",
+  "added": "2026-12-29",
+  "by": "beautifulrem",
+  "cov": [
+   480,
+   "#FFE3C8",
+   "自己电脑上用 AI 画图"
+  ],
+  "name": "Forge Neo Remi",
+  "kind": "pc",
+  "say": "AI 画图，想在自己电脑上画",
+  "what": "在自己电脑上用 AI 画图的软件，用浏览器操作。写一段话就出图，可以排队画很多张，关掉重开也不会丢。",
+  "talk": [],
+  "can": [
+   "画过的图和用过的文字都留着",
+   "手机上也能打开操作",
+   "要有英伟达显卡或苹果芯片的电脑，还要自己下载模型"
+  ],
+  "shots": [
+   "forgeremi-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "下载一个画图模型放进去，写句话试试"
+  ],
+  "url": "https://github.com/beautifulrem/forge-neo-remi"
  }
 ]
