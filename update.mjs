@@ -15,15 +15,15 @@ const today = dayOf(0), WINDOWS = [1, 3, 7, 30];
 
 const FULL = process.argv.includes('--full'), TOP = 60, BUDGET = 880;   // Actions 一小时只给 1000 次查询
 
-// GitHub 搜索一分钟最多 30 次，所以每次之间歇一下；失败重试三次
+// GitHub 搜索一分钟最多 30 次，所以每次之间歇一下；失败会重试
 async function search(q, page = 1) {
   for (let i = 0; ; i++) {
     await nap(2300);
     try {
       const r = gh('-X', 'GET', 'search/repositories', '-f', 'q=' + q, '-f', 'sort=stars', '-f', 'per_page=100', '-f', 'page=' + page);
-      if (r.incomplete_results && i < 2) continue;
+      if (r.incomplete_results && i < 5) { await nap(3000 * i); continue; }   // GitHub 没搜完就返回了，会漏项目，要重搜
       return r.items;
-    } catch (e) { if (i >= 3) throw e; await nap(20000); }
+    } catch (e) { if (i >= 6) throw e; await nap(20000); }
   }
 }
 
@@ -50,10 +50,15 @@ async function pool(q, lo) {
 }
 const repos = {};   // 今天查过涨星的：{小写名: {repo, star, inc, …}}
 if (scan) {
-  await pool(`created:>${dayOf(31)}`, 200);
-  await pool(`created:${dayOf(200)}..${dayOf(31)}`, 1500);
-  await pool('', 20000);
-  await pool(`pushed:>${dayOf(30)}`, 5000);
+  const usual = Math.max(...[1, 2, 3, 4, 5, 6, 7].map(n => Object.keys(read(`days/${dayOf(n)}.json`, {})).length));   // 最近一周最多扫到过几个
+  for (let i = 0; i < 2; i++) {
+    await pool(`created:>${dayOf(31)}`, 200);
+    await pool(`created:${dayOf(200)}..${dayOf(31)}`, 1500);
+    await pool('', 20000);
+    await pool(`pushed:>${dayOf(30)}`, 5000);
+    if (found.size >= usual * .96) break;
+    console.log(`只扫到 ${found.size} 个，前几天有 ${usual} 个，${i ? '补扫后还是少，先用这些' : '多半漏了，再扫一遍补上'}`);
+  }
   const snap = {};
   for (const [k, r] of [...found].sort((a, b) => a[0] < b[0] ? -1 : 1)) snap[k] = r.stargazers_count;
   write(`days/${today}.json`, snap, 0);

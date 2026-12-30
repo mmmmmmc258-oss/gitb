@@ -3099,5 +3099,157 @@
    "下载一个画图模型放进去，写句话试试"
   ],
   "url": "https://github.com/beautifulrem/forge-neo-remi"
+ },
+ {
+  "id": "cursorplugins",
+  "repo": "cursor/plugins",
+  "added": "2026-12-30",
+  "by": "cursor",
+  "cov": [
+   480,
+   "#0E6F66",
+   "给 Cursor添新本事"
+  ],
+  "name": "Cursor 官方插件",
+  "kind": "web",
+  "say": "用 Cursor 写东西，还能加本事",
+  "what": "Cursor 是一个能用 AI 写程序的软件。这里是它的官方插件清单：接上各种网站和工具后，AI 就能直接帮你查、帮你办。",
+  "talk": [],
+  "can": [
+   "几百个插件，一行一个说明",
+   "有教学、设计、查价格、做图等很多类",
+   "英文；要先装 Cursor 才用得上"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“打开网页”",
+   "在表格里找想要的插件",
+   "到 Cursor 的插件市场里搜名字安装"
+  ],
+  "go": "https://github.com/cursor/plugins",
+  "url": "https://github.com/cursor/plugins"
+ },
+ {
+  "id": "gln",
+  "repo": "constantterm/gln",
+  "added": "2026-12-30",
+  "by": "constantterm",
+  "cov": [
+   480,
+   "#EADCFB",
+   "匿名的人挑战数学难题"
+  ],
+  "name": "GLn 数学证明",
+  "kind": "web",
+  "say": "有人说，证明了黎曼猜想",
+  "what": "一位匿名的人放出来的数学证明，用电脑能检查的写法写成，说里面包括黎曼猜想这样的大难题。真假要等数学家核对，先当新闻看。",
+  "talk": [],
+  "can": [
+   "黎曼猜想是数学里最有名的难题之一",
+   "作者没有留名字",
+   "全是英文和公式，普通人看不懂内容"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“打开网页”",
+   "想知道怎么回事，把网址发给 AI，让它用大白话讲",
+   "过阵子再看有没有专家确认"
+  ],
+  "go": "https://github.com/constantterm/gln",
+  "url": "https://github.com/constantterm/gln"
+ },
+ {
+  "id": "raea",
+  "repo": "shinyobjectz/raea",
+  "added": "2026-12-30",
+  "by": "shinyobjectz",
+  "cov": [
+   480,
+   "#23262E",
+   "说要什么AI 做视频"
+  ],
+  "name": "Render Anything",
+  "kind": "pc",
+  "say": "拍了几段素材，想剪成广告",
+  "what": "让 AI 在你自己电脑上做视频、广告、动画和小游戏。你说要改哪里，它来动手；一条片子能一次出好几个版本给你挑。",
+  "talk": [],
+  "can": [
+   "能剪你的素材，也能从头做",
+   "横屏、竖屏、方形一起出",
+   "免费，不用注册；英文"
+  ],
+  "shots": [
+   "raea-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：把这几段剪成 15 秒广告，加上字幕"
+  ],
+  "url": "https://renderanything.ai"
+ },
+ {
+  "id": "droidmony",
+  "repo": "NarYuki/Droidmony",
+  "added": "2026-12-30",
+  "by": "NarYuki",
+  "cov": [
+   480,
+   "#DDEBFF",
+   "安卓手机里打开鸿蒙"
+  ],
+  "name": "Droidmony",
+  "kind": "web",
+  "say": "没有华为手机，也想试试鸿蒙",
+  "what": "一个安卓 App，能在安卓手机里跑起华为的鸿蒙系统，手机版和电脑版的桌面都有。还在开发，毛病不少，看个新鲜。",
+  "talk": [],
+  "can": [
+   "不用刷机，不用拿最高权限",
+   "能装鸿蒙的安装文件，应用市场里的下不了",
+   "要骁龙芯片、安卓 12 以上，占 13GB 以上空间"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“打开网页”，先看说明里支持哪些手机",
+   "想装，用安卓手机打开它的下载页",
+   "建一个容器，等它下载好"
+  ],
+  "go": "https://github.com/NarYuki/Droidmony",
+  "url": "https://github.com/NarYuki/Droidmony"
+ },
+ {
+  "id": "impeccable",
+  "repo": "pbakaus/impeccable",
+  "added": "2026-12-30",
+  "by": "pbakaus",
+  "cov": [
+   480,
+   "#FFF1BF",
+   "去掉网页的AI 味"
+  ],
+  "name": "Impeccable",
+  "kind": "pc",
+  "say": "AI 做的网页，一看就是 AI 做的",
+  "what": "给写程序的 AI 用的设计工具。它会挑出那些千篇一律的“AI 味”，把页面改得更像设计师做的，改完再自己检查一遍。",
+  "talk": [],
+  "can": [
+   "能查已有的网页哪里不好看",
+   "不用注册账号",
+   "Claude Code、Codex 等十几种 AI 都能装；英文"
+  ],
+  "shots": [
+   "impeccable-1"
+  ],
+  "cap": "项目官方图，用它做出来的网页",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：用 Impeccable 检查一下我的网页"
+  ],
+  "url": "https://impeccable.style"
  }
 ]

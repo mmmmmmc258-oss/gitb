@@ -30,5 +30,8 @@
  "excellencedicanyon/external-rob-run-renz": "2026-12-28 没有任何说明，项目在 GitHub 上已经打不开",
  "kesnsandi/uncensored-ai-image-video-generator": "2026-12-29 成人内容推广",
  "jasersandi/ai-girlfriend-photo-video-generator": "2026-12-29 成人内容推广",
- "zhinea/tinydroid": "2026-12-29 官方说明写了没有签名，Windows 会弹安全提醒，微软杀毒可能会拦"
+ "zhinea/tinydroid": "2026-12-29 官方说明写了没有签名，Windows 会弹安全提醒，微软杀毒可能会拦",
+ "andrew-babo/gflow4ai": "2026-12-30 官方说明写了没有签名，要用户点“仍要运行”",
+ "togg53192-cmd/jailbreaks": "2026-12-30 教人绕过 AI 的安全限制",
+ "physicsdolphin/nv-uefi-unlocker": "2026-12-30 官方说明写了会被部分杀毒软件报毒；还会解开显卡的出厂限制"
 }
