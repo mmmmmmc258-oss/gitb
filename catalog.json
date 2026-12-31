@@ -3251,5 +3251,157 @@
    "说：用 Impeccable 检查一下我的网页"
   ],
   "url": "https://impeccable.style"
+ },
+ {
+  "id": "wetpixels",
+  "repo": "DeadInternetStudios/wet-pixels",
+  "added": "2026-12-31",
+  "by": "DeadInternetStudios",
+  "cov": [
+   480,
+   "#0E6F66",
+   "像素画也有光影"
+  ],
+  "name": "Wet Pixels",
+  "kind": "pc",
+  "say": "想做像素小游戏，画面要有光影",
+  "what": "教 AI 画像素风游戏画面的工具。角色、场景画好以后，还能让灯光、下雨、白天黑夜跟着变，影子也会动。",
+  "talk": [],
+  "can": [
+   "画出来的动作连贯，像素大小一致",
+   "光影和天气要配合免费的 Godot 游戏软件",
+   "刚发布的早期版本；英文"
+  ],
+  "shots": [
+   "wetpixels-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：画一个雨夜的小镇，路灯要亮"
+  ],
+  "url": "https://github.com/DeadInternetStudios/wet-pixels"
+ },
+ {
+  "id": "firecrawl",
+  "repo": "firecrawl/firecrawl",
+  "added": "2026-12-31",
+  "by": "firecrawl",
+  "cov": [
+   480,
+   "#EADCFB",
+   "让 AI读懂网页"
+  ],
+  "name": "Firecrawl",
+  "kind": "pc",
+  "say": "让 AI 查资料，它却打不开网页",
+  "what": "给 AI 用的“读网页”工具。给它网址或问题，它去搜、去打开网页，把正文整理干净再交给 AI。",
+  "talk": [],
+  "can": [
+   "能搜索、能读网页、能在网页上点",
+   "可以装在自己电脑上，也有网上的版本",
+   "网上的版本每月送一些免费次数，多了要付钱；英文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：用 Firecrawl 帮我查一下××"
+  ],
+  "url": "https://firecrawl.dev"
+ },
+ {
+  "id": "pocketnt",
+  "repo": "everettjf/PocketNT",
+  "added": "2026-12-31",
+  "by": "everettjf",
+  "cov": [
+   480,
+   "#23262E",
+   "安卓手机用电脑软件"
+  ],
+  "name": "PocketNT",
+  "kind": "web",
+  "say": "出门没带电脑，要开个 Windows 软件",
+  "what": "一个安卓 App，能在安卓手机和平板上直接打开 Windows 软件，有桌面、开始菜单、文件夹。还在开发，不是什么软件都能开。",
+  "talk": [],
+  "can": [
+   "不用电脑，不用刷机",
+   "官方演示里能开表格软件和音频软件",
+   "要安卓 10 以上，占约 14GB，还要有 Windows 11 的授权"
+  ],
+  "shots": [
+   "pocketnt-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”，先看演示",
+   "想装，用安卓手机打开官网下载",
+   "照提示一步步准备好"
+  ],
+  "go": "https://pocketnt.com",
+  "url": "https://github.com/everettjf/PocketNT"
+ },
+ {
+  "id": "kaban",
+  "repo": "AffPapa/Kaban",
+  "added": "2026-12-31",
+  "by": "AffPapa",
+  "cov": [
+   480,
+   "#DDEBFF",
+   "一个窗口一个账号"
+  ],
+  "name": "Kaban",
+  "kind": "pc",
+  "say": "同一个网站，好几个账号来回登",
+  "what": "苹果电脑上的浏览器，每个窗口都是一个独立的身份，登录、记录、密码互不相干。还自带文档、表格、笔记和邮件。",
+  "talk": [],
+  "can": [
+   "几个账号能同时开着，不串",
+   "资料都存在自己电脑上",
+   "只有苹果芯片的电脑能用；界面英文或俄文"
+  ],
+  "shots": [
+   "kaban-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "从下面的官方地址下载",
+   "给每个账号建一个身份",
+   "点哪个身份，就用哪个账号上网"
+  ],
+  "url": "https://browser.free/en"
+ },
+ {
+  "id": "trapman",
+  "repo": "colombo-77/Trapman",
+  "added": "2026-12-31",
+  "by": "colombo-77",
+  "cov": [
+   480,
+   "#FFF1BF",
+   "给 AI 黑客造个迷宫"
+  ],
+  "name": "Trapman",
+  "kind": "pc",
+  "say": "黑客用 AI 来攻击，让它白忙",
+  "what": "一个骗 AI 黑客的假公司网络。里面全是假线索，进来一步还有下一步，永远走不到头，白白耗掉对方的时间和钱。",
+  "talk": [],
+  "can": [
+   "里面没有真东西，全是编的",
+   "能看到谁来过、试了什么",
+   "给懂网络安全的人用；英文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明，先在自己电脑里跑起来",
+   "打开它的面板，看看迷宫长什么样"
+  ],
+  "url": "https://github.com/colombo-77/Trapman"
  }
 ]

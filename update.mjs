@@ -50,15 +50,10 @@ async function pool(q, lo) {
 }
 const repos = {};   // 今天查过涨星的：{小写名: {repo, star, inc, …}}
 if (scan) {
-  const usual = Math.max(...[1, 2, 3, 4, 5, 6, 7].map(n => Object.keys(read(`days/${dayOf(n)}.json`, {})).length));   // 最近一周最多扫到过几个
-  for (let i = 0; i < 2; i++) {
-    await pool(`created:>${dayOf(31)}`, 200);
-    await pool(`created:${dayOf(200)}..${dayOf(31)}`, 1500);
-    await pool('', 20000);
-    await pool(`pushed:>${dayOf(30)}`, 5000);
-    if (found.size >= usual * .96) break;
-    console.log(`只扫到 ${found.size} 个，前几天有 ${usual} 个，${i ? '补扫后还是少，先用这些' : '多半漏了，再扫一遍补上'}`);
-  }
+  await pool(`created:>${dayOf(31)}`, 200);
+  await pool(`created:${dayOf(200)}..${dayOf(31)}`, 1500);
+  await pool('', 20000);
+  await pool(`pushed:>${dayOf(30)}`, 5000);
   const snap = {};
   for (const [k, r] of [...found].sort((a, b) => a[0] < b[0] ? -1 : 1)) snap[k] = r.stargazers_count;
   write(`days/${today}.json`, snap, 0);
