@@ -3403,5 +3403,124 @@
    "打开它的面板，看看迷宫长什么样"
   ],
   "url": "https://github.com/colombo-77/Trapman"
+ },
+ {
+  "id": "bleed",
+  "repo": "anomalyco/bleed",
+  "added": "2027-01-01",
+  "by": "anomalyco",
+  "cov": [
+   480,
+   "#0E6F66",
+   "网页里排版加修图"
+  ],
+  "name": "Bleed",
+  "kind": "web",
+  "say": "做海报、修图，不想装大软件",
+  "what": "打开网页就能用的设计工具，排版、修照片、做特效都在一张画布上。不用注册，文件留在你自己的电脑里。",
+  "talk": [],
+  "can": [
+   "排版和修图不用来回换软件",
+   "免费，不用账号",
+   "刚出来没几天；英文，电脑上用更顺手"
+  ],
+  "shots": [
+   "bleed-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”",
+   "点 Open the editor 进入画布",
+   "拖一张照片进去试试"
+  ],
+  "go": "https://bleed.build",
+  "url": "https://github.com/anomalyco/bleed"
+ },
+ {
+  "id": "hindsight",
+  "repo": "hindsightai/hindsight",
+  "added": "2027-01-01",
+  "by": "hindsightai",
+  "cov": [
+   480,
+   "#EADCFB",
+   "让 AI记住你说过的"
+  ],
+  "name": "Hindsight",
+  "kind": "pc",
+  "say": "每次都要跟 AI 从头说一遍",
+  "what": "给 AI 加上长期记忆的工具。以前聊过什么、你喜欢什么，它都记下来，还会从里面总结经验，下次不用再教。",
+  "talk": [],
+  "can": [
+   "能给每个用户单独记一份",
+   "能装在自己电脑上，也有收费的网上版本",
+   "主要给做 AI 产品的人用；英文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "告诉 AI 几件你的习惯，换个新对话看它记不记得"
+  ],
+  "url": "https://hindsight.ai/oss"
+ },
+ {
+  "id": "moss",
+  "repo": "usemoss/moss",
+  "added": "2027-01-01",
+  "by": "usemoss",
+  "cov": [
+   480,
+   "#23262E",
+   "AI 回话快一点"
+  ],
+  "name": "Moss",
+  "kind": "pc",
+  "say": "跟 AI 打电话，它总要愣一下",
+  "what": "给开发者用的 AI 服务，主打回话快，还能边答边查你给的资料。适合做语音客服、网页助手这类要马上接话的东西。",
+  "talk": [],
+  "can": [
+   "自带查资料，不用另外搭",
+   "原来用 OpenAI 写的程序也能接",
+   "按用量收费，要先注册；英文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "到官网注册，拿到项目的密钥",
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它接好密钥，问一句话，看回得快不快"
+  ],
+  "url": "https://moss.dev"
+ },
+ {
+  "id": "janestreetskills",
+  "repo": "janestreet/agent_skills",
+  "added": "2027-01-01",
+  "by": "janestreet",
+  "cov": [
+   480,
+   "#DDEBFF",
+   "AI 当家教一题题问你"
+  ],
+  "name": "Jane Street 学习教练",
+  "kind": "pc",
+  "say": "想学点东西，光看记不住",
+  "what": "一家有名的金融公司放出来的“严格家教”。它不直接给答案，先摸清你的底子，再一次问一个问题，学完还会考你。",
+  "talk": [],
+  "can": [
+   "想学什么都行，自己定题目",
+   "会给你的水平打分，隔一阵让你复习",
+   "英文写的，可以让它用中文教你"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "说：用中文教我××"
+  ],
+  "url": "https://github.com/janestreet/agent_skills"
  }
 ]
