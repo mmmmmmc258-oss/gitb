@@ -3522,5 +3522,159 @@
    "说：用中文教我××"
   ],
   "url": "https://github.com/janestreet/agent_skills"
+ },
+ {
+  "id": "odysseus",
+  "repo": "odysseus-dev/odysseus",
+  "added": "2027-01-02",
+  "by": "odysseus-dev",
+  "cov": [
+   480,
+   "#FFF1BF",
+   "自己电脑上的 AI 工作台"
+  ],
+  "name": "Odysseus",
+  "kind": "pc",
+  "say": "想用 AI，又不想把资料传出去",
+  "what": "装在自己电脑上的 AI 工作台，聊天、记笔记、查资料、看邮件都在一个网页里。聊天和文件都存在你自己的电脑上。",
+  "talk": [],
+  "can": [
+   "可以用本机的 AI，也能接网上的",
+   "用本机的 AI，说的话不会传出去",
+   "要先装 Docker，第一次搭有点麻烦；英文"
+  ],
+  "shots": [
+   "odysseus-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "浏览器打开它给的地址，注册一个自己的账号"
+  ],
+  "url": "https://odysseus-dev.github.io/odysseus"
+ },
+ {
+  "id": "cfcomputer",
+  "repo": "cloudflare/computer",
+  "added": "2027-01-02",
+  "by": "cloudflare",
+  "cov": [
+   480,
+   "#17324D",
+   "给 AI 配台网上的电脑"
+  ],
+  "name": "Cloudflare Computer",
+  "kind": "pc",
+  "say": "AI 干活，也得有台自己的电脑",
+  "what": "Cloudflare 做的开发工具，给 AI 配一台网上的“小电脑”：能存文件、能跑程序，关掉再开，东西还在。",
+  "talk": [],
+  "can": [
+   "文件会一直留着",
+   "不占你自己的电脑",
+   "给开发者用，还有没做完的试验功能；英文"
+  ],
+  "shots": [],
+  "cap": "没有合适的官方图，封面是我们做的",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它讲讲你的项目用不用得上",
+   "要用的话，先注册 Cloudflare 账号"
+  ],
+  "url": "https://github.com/cloudflare/computer"
+ },
+ {
+  "id": "unslopdashboard",
+  "repo": "yasirnoori/unslop-dashboard",
+  "added": "2027-01-02",
+  "by": "yasirnoori",
+  "cov": [
+   480,
+   "#DDF3E4",
+   "数据页面改清爽"
+  ],
+  "name": "Unslop Dashboard",
+  "kind": "pc",
+  "say": "AI 做的数据页面，又花又乱",
+  "what": "给 Claude 用的设计本事。把 AI 做的数据页面交给它，它按顺序改：间距、颜色、图标、文字、小图表，改完就清爽了。",
+  "talk": [],
+  "can": [
+   "改完会核对，数字和名字不变",
+   "来自一位设计师自己的作品",
+   "只管数据页面这一类；英文"
+  ],
+  "shots": [
+   "unslopdashboard-1"
+  ],
+  "cap": "项目官方图，改完以后的样子",
+  "how": [
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "让它按官方说明装好",
+   "把你的页面给它，说：用 Unslop Dashboard 改一下"
+  ],
+  "url": "https://github.com/yasirnoori/unslop-dashboard"
+ },
+ {
+  "id": "skycua",
+  "repo": "Accio-org/SkyCUA",
+  "added": "2027-01-02",
+  "by": "Accio-org",
+  "cov": [
+   480,
+   "#FFD9E4",
+   "AI 点鼠标快到能打地鼠"
+  ],
+  "name": "SkyCUA",
+  "kind": "pc",
+  "say": "AI 点鼠标太慢，急死人",
+  "what": "一个专门练过“看屏幕、点鼠标”的 AI，反应特别快，官方演示里能玩打地鼠。电脑、网页、手机都会操作。",
+  "talk": [],
+  "can": [
+   "简单的马上点，难的才停下来想",
+   "官网有 35 段没加速的演示",
+   "研究项目，要很好的显卡才跑得动；英文"
+  ],
+  "shots": [
+   "skycua-1"
+  ],
+  "cap": "项目官方演示的截图",
+  "how": [
+   "先去官网看演示，最好懂",
+   "点下面的“复制给 AI”，发给 Codex 或 Claude Code",
+   "问它：我的电脑跑得动吗？"
+  ],
+  "url": "https://accio-org.github.io/SkyCUA/"
+ },
+ {
+  "id": "reactbits",
+  "repo": "DavidHDev/react-bits",
+  "added": "2027-01-02",
+  "by": "DavidHDev",
+  "cov": [
+   480,
+   "#3B2A7A",
+   "网页动效挑一个就用"
+  ],
+  "name": "React Bits",
+  "kind": "web",
+  "say": "网页太死板，想加点动的东西",
+  "what": "两百多个现成的网页动效：会动的文字、背景、按钮、卡片。在网页上看中哪个，复制给 AI，让它加到你的网站里。",
+  "talk": [],
+  "can": [
+   "每个都能当场看效果、调参数",
+   "大部分免费，另有付费版",
+   "要用在 React 做的网站里；英文"
+  ],
+  "shots": [
+   "reactbits-1"
+  ],
+  "cap": "项目官方图",
+  "how": [
+   "点下面的“打开网页”",
+   "挑一个喜欢的动效，调到满意",
+   "把代码复制给 AI，说：加到我的网页里"
+  ],
+  "go": "https://reactbits.dev",
+  "url": "https://github.com/DavidHDev/react-bits"
  }
 ]
