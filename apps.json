@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2027-01-02T12:49:20.102Z",
+ "at": "2027-01-02T15:15:54.724Z",
  "day": "1 月 2 日",
  "apps": [
   {
@@ -33,7 +33,7 @@
    ],
    "tip": "Windows 里没装中文文字识别的话，要先补装才认得中文。",
    "url": "https://github.com/microsoft/PowerToys",
-   "star": 143444,
+   "star": 143453,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -104,7 +104,7 @@
    ],
    "go": "https://excalidraw.com",
    "url": "https://github.com/excalidraw/excalidraw",
-   "star": 138467,
+   "star": 138474,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -164,7 +164,7 @@
    ],
    "go": "https://apps.apple.com/app/id1661733229",
    "url": "https://github.com/localsend/localsend",
-   "star": 107970,
+   "star": 108000,
    "on": "1 月 2 日",
    "upd": "2026-12-25",
    "inc": {
@@ -229,7 +229,7 @@
    ],
    "go": "https://apps.apple.com/app/id6738622779",
    "url": "https://github.com/readest/readest",
-   "star": 28091,
+   "star": 28095,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -338,7 +338,7 @@
     "把视频拖进去，选个档位，点 Start"
    ],
    "url": "https://handbrake.fr/downloads.php",
-   "star": 25736,
+   "star": 25741,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -379,7 +379,7 @@
    ],
    "go": "https://apps.apple.com/app/id1567437057",
    "url": "https://github.com/organicmaps/organicmaps",
-   "star": 16571,
+   "star": 16576,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -419,7 +419,7 @@
    ],
    "go": "https://apps.apple.com/app/id1315599797",
    "url": "https://github.com/laurent22/joplin",
-   "star": 57921,
+   "star": 57922,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -459,9 +459,9 @@
    ],
    "go": "https://apps.apple.com/app/id1137397744",
    "url": "https://github.com/bitwarden/clients",
-   "star": 14601,
+   "star": 14604,
    "on": "1 月 2 日",
-   "upd": "2027-01-01",
+   "upd": "2027-01-02",
    "inc": {
     "1": 10,
     "3": 30,
@@ -500,7 +500,7 @@
    ],
    "go": "https://apps.apple.com/app/id1542026904",
    "url": "https://github.com/ente/ente",
-   "star": 31546,
+   "star": 31551,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -582,7 +582,7 @@
    ],
    "go": "https://apps.apple.com/app/id6502579498",
    "url": "https://github.com/a-ghorbani/pocketpal-ai",
-   "star": 10978,
+   "star": 10983,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -663,7 +663,7 @@
    ],
    "go": "https://apps.apple.com/app/id650377962",
    "url": "https://github.com/videolan/vlc-ios",
-   "star": 21052,
+   "star": 21057,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -703,7 +703,7 @@
    ],
    "go": "https://bentopdf.com",
    "url": "https://github.com/alam00000/bentopdf",
-   "star": 16962,
+   "star": 16963,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -744,7 +744,7 @@
    ],
    "go": "https://vert.sh",
    "url": "https://github.com/VERT-sh/VERT",
-   "star": 16507,
+   "star": 16508,
    "on": "1 月 2 日",
    "upd": "2026-12-29",
    "inc": {
@@ -785,7 +785,7 @@
    ],
    "go": "https://qwerty.kaiyi.cool",
    "url": "https://github.com/RealKai42/qwerty-learner",
-   "star": 24425,
+   "star": 24426,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -826,7 +826,7 @@
    ],
    "go": "https://howtocook.aiursoft.com",
    "url": "https://github.com/Anduin2017/HowToCook",
-   "star": 105200,
+   "star": 105198,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -866,7 +866,7 @@
    ],
    "go": "https://lichess.org",
    "url": "https://github.com/lichess-org/lila",
-   "star": 19255,
+   "star": 19257,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -988,7 +988,7 @@
    ],
    "tip": "它的功能很多，只用截图和录屏就够了，别的可以不管。",
    "url": "https://apps.microsoft.com/detail/9nblggh4z1sp",
-   "star": 42964,
+   "star": 42968,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1027,7 +1027,7 @@
     "有手绘板就插上，直接能用"
    ],
    "url": "https://krita.org/en/download/",
-   "star": 11142,
+   "star": 11144,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1067,7 +1067,7 @@
     "选中一本，点“转换书籍”，挑要的格式"
    ],
    "url": "https://calibre-ebook.com/zh_CN/download_windows",
-   "star": 26933,
+   "star": 26936,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1107,7 +1107,7 @@
     "拖着天空转，点一颗星看它的名字"
    ],
    "url": "https://stellarium.org",
-   "star": 10312,
+   "star": 10313,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1148,7 +1148,7 @@
    ],
    "tip": "看 Word、Excel 这类文件，可能要另外装插件。",
    "url": "https://apps.microsoft.com/detail/9nv4bs3l1h4s",
-   "star": 26632,
+   "star": 26636,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -1227,7 +1227,7 @@
     "拖动滑块调亮度；没反应的话，看看显示器设置里 DDC/CI 有没有打开"
    ],
    "url": "https://apps.microsoft.com/detail/9pljwwsv01lk",
-   "star": 9752,
+   "star": 9753,
    "on": "1 月 2 日",
    "upd": "2026-12-30",
    "inc": {
@@ -1264,7 +1264,7 @@
     "登录你平时用的 AI，就能开聊"
    ],
    "url": "https://alma.now",
-   "star": 8684,
+   "star": 8706,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1303,7 +1303,7 @@
     "填一次 AI 的密钥，几个助手都能用"
    ],
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-   "star": 89597,
+   "star": 89778,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1342,7 +1342,7 @@
     "打开它，选一个项目文件夹，说你要做什么"
    ],
    "url": "https://orca.dev",
-   "star": 230901,
+   "star": 231137,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1381,7 +1381,7 @@
     "让 AI 用它写个小程序试试"
    ],
    "url": "https://blood-lang.org",
-   "star": 37227,
+   "star": 37665,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1420,7 +1420,7 @@
     "告诉 AI 你关心什么、想发到哪里"
    ],
    "url": "https://github.com/Thysrael/Horizon",
-   "star": 25416,
+   "star": 25454,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1457,7 +1457,7 @@
     "登录过的 AI 会自动出现，选一个开始"
    ],
    "url": "https://t3.codes/download",
-   "star": 121014,
+   "star": 121147,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1496,7 +1496,7 @@
     "打开后点一下 CPU 或内存，就能排出谁占得多"
    ],
    "url": "https://argustask.com",
-   "star": 48077,
+   "star": 48231,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1535,7 +1535,7 @@
     "先填好允许检查的范围，再开始"
    ],
    "url": "https://github.com/BaaRai/ARTEX",
-   "star": 62297,
+   "star": 62445,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1573,7 +1573,7 @@
    ],
    "go": "https://github.com/RxinnotRstar/Rxinns-video-museum",
    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-   "star": 8265,
+   "star": 8291,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1612,7 +1612,7 @@
     "说清你想让这队 AI 完成什么"
    ],
    "url": "https://github.com/future-agi/omega",
-   "star": 8778,
+   "star": 8825,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1651,7 +1651,7 @@
     "跟 AI 说：用 Sculta 做一个××，多大尺寸"
    ],
    "url": "https://github.com/wrong-nebula/sculta",
-   "star": 44061,
+   "star": 44156,
    "on": "1 月 2 日",
    "upd": "2026-12-29",
    "inc": {
@@ -1690,7 +1690,7 @@
     "把你做的 AI 接上，先看它的记录"
    ],
    "url": "https://futureagi.com",
-   "star": 8741,
+   "star": 8772,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1727,7 +1727,7 @@
     "先让它把官方的示例短片做出来看看"
    ],
    "url": "https://github.com/anomalyco/bloodshot",
-   "star": 9437,
+   "star": 9540,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1801,7 +1801,7 @@
     "只装在闲置的电脑上，会换掉原来的系统"
    ],
    "url": "https://t3os.dev",
-   "star": 2420,
+   "star": 2433,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1840,7 +1840,7 @@
     "告诉 AI：看看这个软件的××功能是怎么做的"
    ],
    "url": "https://rea.tools",
-   "star": 520172,
+   "star": 520332,
    "on": "1 月 2 日",
    "upd": "2026-12-30",
    "inc": {
@@ -1879,7 +1879,7 @@
     "让 AI 用它打开一个网页，截张图试试"
    ],
    "url": "https://obscura.sh",
-   "star": 47866,
+   "star": 47912,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -1918,7 +1918,7 @@
     "用手机扫电脑上的二维码"
    ],
    "url": "https://tailremote.com",
-   "star": 21322,
+   "star": 21368,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -1957,7 +1957,7 @@
     "先选“只给我看”，熟了再让它动手"
    ],
    "url": "https://skyfallmac.github.io/",
-   "star": 3485,
+   "star": 3490,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -1995,7 +1995,7 @@
    ],
    "go": "https://github.com/the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
-   "star": 26843,
+   "star": 26859,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -2034,7 +2034,7 @@
     "装好后像平时一样提要求就行"
    ],
    "url": "https://ecc.tools",
-   "star": 333412,
+   "star": 333488,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2071,7 +2071,7 @@
     "复制一条爆款链接，说清楚要换成什么"
    ],
    "url": "https://popost.ai",
-   "star": 14503,
+   "star": 14550,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -2109,7 +2109,7 @@
    ],
    "go": "https://github.com/anthropics/rattle",
    "url": "https://github.com/anthropics/rattle",
-   "star": 34898,
+   "star": 34910,
    "on": "1 月 2 日",
    "upd": "2026-12-17",
    "inc": {
@@ -2149,7 +2149,7 @@
    ],
    "go": "https://github.com/jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
-   "star": 12620,
+   "star": 12635,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2189,7 +2189,7 @@
    ],
    "go": "https://google.github.io/GNM/",
    "url": "https://github.com/google/GNM",
-   "star": 11951,
+   "star": 11977,
    "on": "1 月 2 日",
    "upd": "2026-12-29",
    "inc": {
@@ -2226,7 +2226,7 @@
     "先装一两个试试，别一次装完"
    ],
    "url": "https://aihero.dev/skills",
-   "star": 365593,
+   "star": 365794,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2263,7 +2263,7 @@
     "把素材放进文件夹，说你想要什么样的片子"
    ],
    "url": "https://hyperframes.studio",
-   "star": 118587,
+   "star": 118685,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2302,7 +2302,7 @@
     "像平时一样提要求，看看是不是短了"
    ],
    "url": "https://ponytail.dev",
-   "star": 224213,
+   "star": 224317,
    "on": "1 月 2 日",
    "upd": "2026-12-14",
    "inc": {
@@ -2341,7 +2341,7 @@
     "挑一个你电脑带得动的模型，下载后开聊"
    ],
    "url": "https://github.com/Niko1221/Strata",
-   "star": 73139,
+   "star": 73221,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -2379,7 +2379,7 @@
    ],
    "go": "https://idroid.run/",
    "url": "https://github.com/tiann/iDroid",
-   "star": 25971,
+   "star": 26074,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2416,7 +2416,7 @@
     "说：我想做一个××，看它怎么问你"
    ],
    "url": "https://github.com/obra/superpowers",
-   "star": 347201,
+   "star": 347269,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -2453,7 +2453,7 @@
     "挑一个喜欢的网站风格，让 AI 照着做"
    ],
    "url": "https://getdesign.md/",
-   "star": 150625,
+   "star": 150688,
    "on": "1 月 2 日",
    "upd": "2026-12-21",
    "inc": {
@@ -2490,7 +2490,7 @@
     "先告诉它哪些网站允许你查"
    ],
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "star": 41518,
+   "star": 41527,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2529,7 +2529,7 @@
     "先定好演练范围，再开始"
    ],
    "url": "https://decepticon.red",
-   "star": 34769,
+   "star": 34930,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2567,7 +2567,7 @@
    ],
    "go": "https://github.com/codecrafters-io/build-your-own-x",
    "url": "https://github.com/codecrafters-io/build-your-own-x",
-   "star": 573017,
+   "star": 573049,
    "on": "1 月 2 日",
    "upd": "2026-12-29",
    "inc": {
@@ -2605,7 +2605,7 @@
    ],
    "go": "https://github.com/sindresorhus/awesome",
    "url": "https://github.com/sindresorhus/awesome",
-   "star": 562929,
+   "star": 563004,
    "on": "1 月 2 日",
    "upd": "2026-09-02",
    "inc": {
@@ -2643,7 +2643,7 @@
    ],
    "go": "https://github.com/public-apis/public-apis",
    "url": "https://github.com/public-apis/public-apis",
-   "star": 507948,
+   "star": 507979,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -2681,7 +2681,7 @@
    ],
    "go": "https://www.freecodecamp.org/",
    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-   "star": 460837,
+   "star": 460846,
    "on": "1 月 2 日",
    "upd": "2026-12-30",
    "inc": {
@@ -2719,7 +2719,7 @@
    ],
    "go": "https://ebookfoundation.github.io/free-programming-books/",
    "url": "https://github.com/EbookFoundation/free-programming-books",
-   "star": 404701,
+   "star": 404707,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -2759,7 +2759,7 @@
    ],
    "go": "https://github.com/donnemartin/system-design-primer",
    "url": "https://github.com/donnemartin/system-design-primer",
-   "star": 382676,
+   "star": 382690,
    "on": "1 月 2 日",
    "upd": "2026-09-15",
    "inc": {
@@ -2797,7 +2797,7 @@
    ],
    "go": "https://roadmap.sh",
    "url": "https://github.com/nilbuild/developer-roadmap",
-   "star": 374940,
+   "star": 374948,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -2835,7 +2835,7 @@
    ],
    "go": "https://github.com/jwasham/coding-interview-university",
    "url": "https://github.com/jwasham/coding-interview-university",
-   "star": 366437,
+   "star": 366438,
    "on": "1 月 2 日",
    "upd": "2026-11-07",
    "inc": {
@@ -2873,9 +2873,9 @@
    ],
    "go": "https://awesome-selfhosted.net/",
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-   "star": 352413,
+   "star": 352454,
    "on": "1 月 2 日",
-   "upd": "2027-01-01",
+   "upd": "2027-01-02",
    "inc": {
     "1": 325,
     "3": 1026,
@@ -2911,7 +2911,7 @@
    ],
    "go": "https://awesome-python.com/",
    "url": "https://github.com/vinta/awesome-python",
-   "star": 344222,
+   "star": 344249,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -2948,7 +2948,7 @@
     "浏览器会自动打开，填好密钥就能用"
    ],
    "url": "https://deepseek.com/harness",
-   "star": 304007,
+   "star": 304078,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -2986,7 +2986,7 @@
    ],
    "go": "https://github.com/practical-tutorials/project-based-learning",
    "url": "https://github.com/practical-tutorials/project-based-learning",
-   "star": 292820,
+   "star": 292831,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -3024,7 +3024,7 @@
    ],
    "go": "https://996.icu",
    "url": "https://github.com/996icu/996.ICU",
-   "star": 277184,
+   "star": 277183,
    "on": "1 月 2 日",
    "upd": "2025-08-22",
    "inc": {
@@ -3062,7 +3062,7 @@
    ],
    "go": "https://github.com/trimstray/the-book-of-secret-knowledge",
    "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-   "star": 271087,
+   "star": 271120,
    "on": "1 月 2 日",
    "upd": "2024-11-19",
    "inc": {
@@ -3100,7 +3100,7 @@
    ],
    "go": "https://github.com/torvalds/linux",
    "url": "https://github.com/torvalds/linux",
-   "star": 258697,
+   "star": 258711,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -3139,7 +3139,7 @@
     "然后像平时一样说：帮我做一个××的网页"
    ],
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "star": 178289,
+   "star": 178359,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3178,7 +3178,7 @@
     "告诉它网址，还有你想拿到什么"
    ],
    "url": "https://reverseapi.dev",
-   "star": 18770,
+   "star": 18906,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3217,7 +3217,7 @@
     "先去官网的试玩页看看效果"
    ],
    "url": "https://www.openui.com",
-   "star": 29544,
+   "star": 29557,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -3256,7 +3256,7 @@
     "说：帮我做一条××的宣传片，30 秒"
    ],
    "url": "https://github.com/Leonxlnx/cinetic",
-   "star": 17534,
+   "star": 17581,
    "on": "1 月 2 日",
    "upd": "2026-12-26",
    "inc": {
@@ -3295,7 +3295,7 @@
     "接上你常用的聊天软件，发条消息试试"
    ],
    "url": "https://openclaw.ai",
-   "star": 397297,
+   "star": 397306,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3332,7 +3332,7 @@
     "说：帮我看看小红书上大家怎么评价××"
    ],
    "url": "https://agent-reach.ai",
-   "star": 132461,
+   "star": 132528,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -3371,7 +3371,7 @@
     "让 AI 用它打开一个网页，截张图试试"
    ],
    "url": "https://bloodbrowser.context.dev",
-   "star": 6543,
+   "star": 6586,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3411,7 +3411,7 @@
    ],
    "go": "https://github.com/HeyPuter/everything",
    "url": "https://github.com/HeyPuter/everything",
-   "star": 19751,
+   "star": 19780,
    "on": "1 月 2 日",
    "upd": "2026-12-18",
    "inc": {
@@ -3448,7 +3448,7 @@
     "让 AI 用它编译一个小程序试试"
    ],
    "url": "https://rysana.com/ftlc",
-   "star": 2363,
+   "star": 2372,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3485,7 +3485,7 @@
     "把 PDF 给它，说：转成文字，表格留着"
    ],
    "url": "https://github.com/opendatalab/MinerU",
-   "star": 91154,
+   "star": 91181,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3522,7 +3522,7 @@
     "先跑官方的例子，看 AI 怎么操作"
    ],
    "url": "https://docs.nvidia.com/noca/docs/overview",
-   "star": 15659,
+   "star": 15696,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -3638,7 +3638,7 @@
     "说：画一个会挥剑的狐狸，再做张地图"
    ],
    "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "star": 16969,
+   "star": 17046,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3677,7 +3677,7 @@
     "点侧栏底部的手机图标，照提示连接"
    ],
    "url": "https://uumit.com/dsh-remote/",
-   "star": 4510,
+   "star": 4511,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -3717,7 +3717,7 @@
    ],
    "go": "https://openui.lol/",
    "url": "https://github.com/21ar/open-ui",
-   "star": 7170,
+   "star": 7188,
    "on": "1 月 2 日",
    "upd": "2026-12-28",
    "inc": {
@@ -3755,7 +3755,7 @@
    ],
    "go": "https://dkaraush.github.io/tinyasr/web/",
    "url": "https://github.com/dkaraush/tinyasr",
-   "star": 16788,
+   "star": 17002,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3792,7 +3792,7 @@
     "填好名字、邮箱和地区，信看过了再发"
    ],
    "url": "https://databrokers.dev",
-   "star": 15092,
+   "star": 15127,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3831,7 +3831,7 @@
     "放几份文件进去，问一个问题试试"
    ],
    "url": "https://github.com/KrisWuli006/k-graph-saas",
-   "star": 1952,
+   "star": 1953,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3870,7 +3870,7 @@
     "下载一个画图模型放进去，写句话试试"
    ],
    "url": "https://github.com/beautifulrem/forge-neo-remi",
-   "star": 5844,
+   "star": 5843,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -3908,7 +3908,7 @@
    ],
    "go": "https://github.com/cursor/plugins",
    "url": "https://github.com/cursor/plugins",
-   "star": 34700,
+   "star": 34762,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -3946,7 +3946,7 @@
    ],
    "go": "https://github.com/constantterm/gln",
    "url": "https://github.com/constantterm/gln",
-   "star": 3170,
+   "star": 3172,
    "on": "1 月 2 日",
    "upd": "2026-12-29",
    "inc": {
@@ -3985,7 +3985,7 @@
     "说：把这几段剪成 15 秒广告，加上字幕"
    ],
    "url": "https://renderanything.ai",
-   "star": 10580,
+   "star": 10751,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4023,7 +4023,7 @@
    ],
    "go": "https://github.com/NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
-   "star": 3801,
+   "star": 3844,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4062,7 +4062,7 @@
     "说：用 Impeccable 检查一下我的网页"
    ],
    "url": "https://impeccable.style",
-   "star": 135309,
+   "star": 135371,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4101,7 +4101,7 @@
     "说：画一个雨夜的小镇，路灯要亮"
    ],
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "star": 5737,
+   "star": 5937,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4138,7 +4138,7 @@
     "说：用 Firecrawl 帮我查一下××"
    ],
    "url": "https://firecrawl.dev",
-   "star": 228896,
+   "star": 229017,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4178,7 +4178,7 @@
    ],
    "go": "https://pocketnt.com",
    "url": "https://github.com/everettjf/PocketNT",
-   "star": 5759,
+   "star": 5885,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4217,7 +4217,7 @@
     "点哪个身份，就用哪个账号上网"
    ],
    "url": "https://browser.free/en",
-   "star": 1314,
+   "star": 1334,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -4254,7 +4254,7 @@
     "打开它的面板，看看迷宫长什么样"
    ],
    "url": "https://github.com/colombo-77/Trapman",
-   "star": 2956,
+   "star": 3110,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4294,7 +4294,7 @@
    ],
    "go": "https://bleed.build",
    "url": "https://github.com/anomalyco/bleed",
-   "star": 2468,
+   "star": 2560,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4331,7 +4331,7 @@
     "告诉 AI 几件你的习惯，换个新对话看它记不记得"
    ],
    "url": "https://hindsight.ai/oss",
-   "star": 79323,
+   "star": 79484,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -4368,7 +4368,7 @@
     "让它接好密钥，问一句话，看回得快不快"
    ],
    "url": "https://moss.dev",
-   "star": 8143,
+   "star": 8292,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
@@ -4405,7 +4405,7 @@
     "说：用中文教我××"
    ],
    "url": "https://github.com/janestreet/agent_skills",
-   "star": 24486,
+   "star": 24538,
    "on": "1 月 2 日",
    "upd": "2026-11-30",
    "inc": {
@@ -4444,7 +4444,7 @@
     "浏览器打开它给的地址，注册一个自己的账号"
    ],
    "url": "https://odysseus-dev.github.io/odysseus",
-   "star": 99364,
+   "star": 99721,
    "on": "1 月 2 日",
    "upd": "2027-01-02",
    "inc": {
@@ -4481,7 +4481,7 @@
     "要用的话，先注册 Cloudflare 账号"
    ],
    "url": "https://github.com/cloudflare/computer",
-   "star": 11565,
+   "star": 11626,
    "on": "1 月 2 日",
    "upd": "2026-12-30",
    "inc": {
@@ -4520,7 +4520,7 @@
     "把你的页面给它，说：用 Unslop Dashboard 改一下"
    ],
    "url": "https://github.com/yasirnoori/unslop-dashboard",
-   "star": 1635,
+   "star": 1741,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -4559,7 +4559,7 @@
     "问它：我的电脑跑得动吗？"
    ],
    "url": "https://accio-org.github.io/SkyCUA/",
-   "star": 1459,
+   "star": 1547,
    "on": "1 月 2 日",
    "upd": "2026-12-31",
    "inc": {
@@ -4599,7 +4599,7 @@
    ],
    "go": "https://reactbits.dev",
    "url": "https://github.com/DavidHDev/react-bits",
-   "star": 57092,
+   "star": 57121,
    "on": "1 月 2 日",
    "upd": "2027-01-01",
    "inc": {
